@@ -1,0 +1,25 @@
+{
+  "note": "Verified full-length playback sources for catalog tracks, by track id. Only official uploads (the artist's channel, its VEVO channel, or the label's auto-generated '<Artist> - Topic' channel) of the same recording are accepted. Each was played through the official YouTube IFrame Player on a third-party page: it loaded, reported its real duration, played past 30 seconds, and reached the ended state. Tracks not listed here play Apple's 30-second preview and are labelled Preview. Add more with `npm run playback:resolve` (needs YOUTUBE_API_KEY), which applies the same rules.",
+  "tracks": {
+    "mariah-carey--vision-of-love": {
+      "provider": "youtube",
+      "videoId": "tov22NtCMC4",
+      "title": "Mariah Carey - Vision Of Love",
+      "channel": "MariahCareyVEVO",
+      "match": "official-video",
+      "durationSec": 210,
+      "verifiedAt": "2026-12-08",
+      "verified": { "embedPlays": true, "beyond30s": true, "reachedEnd": true, "method": "manual: IFrame Player on a third-party page in Chrome" }
+    },
+    "coldplay--yellow": {
+      "provider": "youtube",
+      "videoId": "yKNxeF4KMsY",
+      "title": "Coldplay - Yellow (Official Video)",
+      "channel": "Coldplay",
+      "match": "official-video",
+      "durationSec": 272,
+      "verifiedAt": "2026-12-08",
+      "verified": { "embedPlays": true, "beyond30s": true, "reachedEnd": true, "method": "manual: IFrame Player on a third-party page in Chrome" }
+    }
+  }
+}

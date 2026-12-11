@@ -1,0 +1,925 @@
+{
+  "note": "Album covers pinned by scripts/fetch-album-artwork.ts: exact Apple Music catalog matches, provider-hosted on Apple's CDN (mzstatic). Never downloaded or rehosted. Records with visualMatch were checked by eye because Apple names the release differently (featured credit, band name, soundtrack credit, or an edition with identical artwork); scripts/fetch-album-artwork.ts never overwrites them.",
+  "generatedAt": "2026-12-08T14:13:05Z",
+  "albums": {
+    "lany-a-beautiful-blur": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/fc/fe/22fcfeb5-3bff-ad43-40d2-a4d6ca283a69/dj.numlumei.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1690573503,
+      "collectionName": "a beautiful blur",
+      "artistName": "LANY",
+      "storeUrl": "https://music.apple.com/us/album/1690573503",
+      "copyright": "℗ 2023 Sunset Garden",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-1975-being-funny-in-a-foreign-language": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c7/98/1fc7988e-0a39-5724-1390-e45246250e24/198704825934_Cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1850018862,
+      "collectionName": "Being Funny In A Foreign Language",
+      "artistName": "The 1975",
+      "storeUrl": "https://music.apple.com/us/album/1850018862",
+      "copyright": "℗ 2022 Dirty Hit",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "giveon-give-or-take": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/15/77/9a157761-5d28-9737-1772-56dc04127f15/886449310944.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1627365840,
+      "collectionName": "Give Or Take",
+      "artistName": "GIVĒON",
+      "storeUrl": "https://music.apple.com/us/album/1627365840",
+      "copyright": "℗ 2022 Epic Records. With Not So Fast LLC.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "harry-styles-harry-s-house": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1615584999,
+      "collectionName": "Harry's House",
+      "artistName": "Harry Styles",
+      "storeUrl": "https://music.apple.com/us/album/1615584999",
+      "copyright": "℗ 2022 Erskine Records Limited, under exclusive license to C",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "sza-sos": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1657869377,
+      "collectionName": "SOS",
+      "artistName": "SZA",
+      "storeUrl": "https://music.apple.com/us/album/1657869377",
+      "copyright": "℗ 2022 Top Dawg Entertainment, under exclusive license to RC",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "brent-faiyaz-wasteland": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/23/e5/8b/23e58bc2-e1b3-e83d-d0b2-b0685a88fbd9/dj.cnxxokoa.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1629943089,
+      "collectionName": "WASTELAND",
+      "artistName": "Brent Faiyaz",
+      "storeUrl": "https://music.apple.com/us/album/1629943089",
+      "copyright": "℗ 2022 Lost Kids LLC., Marketed by Venice / Stem",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "adele-30": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1590035691,
+      "collectionName": "30",
+      "artistName": "Adele",
+      "storeUrl": "https://music.apple.com/us/album/1590035691",
+      "copyright": "℗ 2021 Melted Stone under exclusive license to Columbia Reco",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "silk-sonic-an-evening-with-silk-sonic": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4e/b2/25/4eb22575-99e3-8c06-7446-51a99add8b0f/075679754585.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1611637679,
+      "collectionName": "An Evening with Silk Sonic",
+      "artistName": "Bruno Mars, Anderson .Paak & Silk Sonic",
+      "storeUrl": "https://music.apple.com/us/album/1611637679",
+      "copyright": "℗ 2021 Aftermath Entertainment and Atlantic Recording Corpor",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "zack-tabudlo-episode": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/fe/aa/f8feaae7-f0ec-ab22-c06f-1ca45232ea14/21UM1IM13834.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1588000232,
+      "collectionName": "Episode",
+      "artistName": "Zack Tabudlo",
+      "storeUrl": "https://music.apple.com/us/album/1588000232",
+      "copyright": "℗ 2021 Republic Records Philippines, a division of UMG Phili",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "lany-gg-bb-xx": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d4/ed/a0/d4eda068-4307-781e-1415-933c686f5553/21UMGIM61686.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1575772342,
+      "collectionName": "gg bb xx",
+      "artistName": "LANY",
+      "storeUrl": "https://music.apple.com/us/album/1575772342",
+      "copyright": "A Polydor Records Release; ℗ 2021 Side Street Entertainment",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "arthur-nery-isa-lang-single": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bf/63/0c/bf630c2e-4a33-629f-7bb8-ca43737bc08c/cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1600414615,
+      "collectionName": "Isa lang - Single",
+      "artistName": "Arthur Nery",
+      "storeUrl": "https://music.apple.com/us/album/1600414615",
+      "copyright": "℗ 2021 Viva Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "arthur-nery-pagsamo-single": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/b7/24/23b72461-4b92-230a-a1c1-041fb75acbaf/cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1588030248,
+      "collectionName": "Pagsamo - Single",
+      "artistName": "Arthur Nery",
+      "storeUrl": "https://music.apple.com/us/album/1588030248",
+      "copyright": "℗ 2021 Viva Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "olivia-rodrigo-sour": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1560735414,
+      "collectionName": "SOUR",
+      "artistName": "Olivia Rodrigo",
+      "storeUrl": "https://music.apple.com/us/album/1560735414",
+      "copyright": "℗ 2021 Olivia Rodrigo, under exclusive license to Geffen Rec",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "arthur-nery-take-all-the-love-single": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/6e/ae/766eae3d-f3af-4e83-d76d-48c36b50a68a/cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1562679501,
+      "collectionName": "TAKE ALL THE LOVE - Single",
+      "artistName": "Arthur Nery",
+      "storeUrl": "https://music.apple.com/us/album/1562679501",
+      "copyright": "℗ 2021 Viva Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "dua-lipa-future-nostalgia": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1538003494,
+      "collectionName": "Future Nostalgia",
+      "artistName": "Dua Lipa",
+      "storeUrl": "https://music.apple.com/us/album/1538003494",
+      "copyright": "℗ 2020  Dua Lipa Limited under exclusive license to Warner R",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "arthur-nery-happy-w-u-single": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/1b/1f/221b1f08-fc82-65c4-b012-2192b16b2699/cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1545298925,
+      "collectionName": "Happy w u (feat. Jason Dhakal) - Single",
+      "artistName": "Arthur Nery",
+      "storeUrl": "https://music.apple.com/us/album/1545298925",
+      "copyright": "℗ 2020 Viva Records",
+      "verifiedAt": "2026-12-08T14:13:05Z",
+      "visualMatch": {
+        "note": "Apple lists the same single with its featured-artist credit (feat. Jason Dhakal).",
+        "checkedAt": "2026-12-08T14:13:05Z"
+      }
+    },
+    "lany-mama-s-boy": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/d2/ff/96d2ff2e-7e8d-384e-1ee2-14c06f6835e9/20UMGIM33837.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1525736397,
+      "collectionName": "mama's boy",
+      "artistName": "LANY",
+      "storeUrl": "https://music.apple.com/us/album/1525736397",
+      "copyright": "A Polydor Records Release; ℗ 2020 Side Street Entertainment",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "moira-dela-torre-patawad": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/64/33/30/64333008-9520-0fcb-b596-38b4b8dede41/3616404485618.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1690975954,
+      "collectionName": "Patawad",
+      "artistName": "Moira Dela Torre",
+      "storeUrl": "https://music.apple.com/us/album/1690975954",
+      "copyright": "℗ 2020 ABS-CBN Film Productions, Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "giveon-take-time": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/3e/e3/013ee381-76a1-a255-ebb7-4618221767ae/886448342465.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1503721742,
+      "collectionName": "TAKE TIME",
+      "artistName": "GIVĒON",
+      "storeUrl": "https://music.apple.com/us/album/1503721742",
+      "copyright": "℗ 2020 Epic Records. With Not So Fast LLC.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "iv-of-spades-clapclapclap": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/e0/8d/a4e08db1-0d81-e8c4-6fc5-877761b22063/190295484996.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1825378953,
+      "collectionName": "CLAPCLAPCLAP!",
+      "artistName": "IV OF SPADES",
+      "storeUrl": "https://music.apple.com/us/album/1825378953",
+      "copyright": "℗ 2019 IV OF SPADES exclusively distributed by Sony Music En",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "lewis-capaldi-divinely-uninspired-to-a-hellish-extent": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/d7/8f/92d78fb1-df3d-049e-c81d-7022808b151f/19UMGIM02973.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1452618876,
+      "collectionName": "Divinely Uninspired To A Hellish Extent",
+      "artistName": "Lewis Capaldi",
+      "storeUrl": "https://music.apple.com/us/album/1452618876",
+      "copyright": "A Vertigo Berlin release; ℗ 2019 Universal Music GmbH",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "harry-styles-fine-line": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1485802965,
+      "collectionName": "Fine Line",
+      "artistName": "Harry Styles",
+      "storeUrl": "https://music.apple.com/us/album/1485802965",
+      "copyright": "℗ 2019 Erskine Records Limited, under exclusive license to C",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "arthur-nery-letters-never-sent": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/cc/8c/98cc8c6f-7dd5-18ab-2af8-981cd9c13b7f/cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1486562303,
+      "collectionName": "Letters Never Sent",
+      "artistName": "Arthur Nery",
+      "storeUrl": "https://music.apple.com/us/album/1486562303",
+      "copyright": "℗ 2019 Viva Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "ben-and-ben-limasawa-street": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2d/24/fc/2d24fc43-6d66-cb59-2019-a419ddc2e778/886447712573.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1462420099,
+      "collectionName": "Limasawa Street",
+      "artistName": "Ben&Ben",
+      "storeUrl": "https://music.apple.com/us/album/1462420099",
+      "copyright": "℗ 2019 Sony Music Philippines Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "lauv-i-met-you-when-i-was-18-the-playlist": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/3d/e5/5c3de510-1123-0da6-9531-318d9597159c/5056167107347_Cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1771701881,
+      "collectionName": "I met you when I was 18. (the playlist)",
+      "artistName": "LAUV",
+      "storeUrl": "https://music.apple.com/us/album/1771701881",
+      "copyright": "℗ 2018 Lauv",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "december-avenue-kung-di-rin-lang-ikaw-single": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e1/7b/1e/e17b1e16-c364-d610-948f-b9224e13d165/840091303648_Cover.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1649551049,
+      "collectionName": "Kung 'Di Rin Lang Ikaw (feat. Moira Dela Torre) - Single",
+      "artistName": "December Avenue",
+      "storeUrl": "https://music.apple.com/us/album/1649551049",
+      "copyright": "℗ 2018 Tower of Doom Music",
+      "verifiedAt": "2026-12-08T14:13:05Z",
+      "visualMatch": {
+        "note": "Apple lists the same single with its featured-artist credit (feat. Moira Dela Torre).",
+        "checkedAt": "2026-12-08T14:13:05Z"
+      }
+    },
+    "moira-dela-torre-malaya": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/96/76/f39676e2-9ff2-a832-b902-e549ee3fc21d/1221142220012.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1690599278,
+      "collectionName": "Malaya",
+      "artistName": "Moira Dela Torre",
+      "storeUrl": "https://music.apple.com/us/album/1690599278",
+      "copyright": "℗ 2018 ABS-CBN Film Productions, Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "lany-malibu-nights": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b4/35/dc/b435dcd6-1feb-b96f-46ce-9517b06c9e52/00602577021664.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1435482172,
+      "collectionName": "Malibu Nights",
+      "artistName": "LANY",
+      "storeUrl": "https://music.apple.com/us/album/1435482172",
+      "copyright": "℗ 2018 Side Street Entertainment LLC, under exclusive licenc",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-weeknd-my-dear-melancholy": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/aa/b4/2aaab42a-a4cb-a600-4a25-d78961495960/18UMGIM17204.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1363309866,
+      "collectionName": "My Dear Melancholy,",
+      "artistName": "The Weeknd",
+      "storeUrl": "https://music.apple.com/us/album/1363309866",
+      "copyright": "℗ 2018 The Weeknd XO, Inc., manufactured and marketed by Rep",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "jeremy-zucker-summer": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/9c/12/1e9c129d-5c5a-b6e7-8ea2-be2ecf3ee3f9/18UMGIM61523.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1436934821,
+      "collectionName": "summer, - EP",
+      "artistName": "Jeremy Zucker",
+      "storeUrl": "https://music.apple.com/us/album/1436934821",
+      "copyright": "℗ 2018 Republic Records, a division of UMG Recordings, Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "ed-sheeran-divide-divide": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2d/1c/4f/2d1c4fd7-018c-0529-693b-c67fea53b698/190295851286.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1193700601,
+      "collectionName": "÷",
+      "artistName": "Ed Sheeran",
+      "storeUrl": "https://music.apple.com/us/album/1193700601",
+      "copyright": "℗ 2017 Asylum Records UK, a division of Atlantic Records UK,",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "sza-ctrl": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/28/8f/20288f6f-fbf2-fb0f-6732-e7d334e1ff50/886446548432.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1239976329,
+      "collectionName": "Ctrl",
+      "artistName": "SZA",
+      "storeUrl": "https://music.apple.com/us/album/1239976329",
+      "copyright": "℗ 2017 Top Dawg Entertainment, under exclusive license to RC",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-script-freedom-child": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/82/8f/07828fa5-4746-e7a7-3953-539a65b4d484/886446232294.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1256581074,
+      "collectionName": "Freedom Child",
+      "artistName": "The Script",
+      "storeUrl": "https://music.apple.com/us/album/1256581074",
+      "copyright": "℗ 2017 Sony Music Entertainment UK Limited",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "daniel-caesar-freudian": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/cd/1a/b6cd1a5b-83af-a1e2-0ad7-ea530fcf2522/859722261219.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1799080774,
+      "collectionName": "Freudian",
+      "artistName": "Daniel Caesar",
+      "storeUrl": "https://music.apple.com/us/album/1799080774",
+      "copyright": "℗ 2017 Golden Child Recordings",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "her-h-e-r": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/40/34/274034b3-42d9-ba59-b22c-dc4f57672ee0/886446799513.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1294890052,
+      "collectionName": "H.E.R.",
+      "artistName": "H.E.R.",
+      "storeUrl": "https://music.apple.com/us/album/1294890052",
+      "copyright": "℗ 2017 RCA Records, a division of Sony Music Entertainment",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "lany-lany": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9e/1e/b2/9e1eb210-d6d6-efd6-658e-1b59bb78eccf/00602557466126.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440893646,
+      "collectionName": "LANY",
+      "artistName": "LANY",
+      "storeUrl": "https://music.apple.com/us/album/1440893646",
+      "copyright": "℗ 2017 Side Street Entertainment LLC, under exclusive licenc",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "james-arthur-back-from-the-edge": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/9c/97/d99c97db-1aec-9463-52e8-e11db08789e8/886446181547.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1165460147,
+      "collectionName": "Back from the Edge",
+      "artistName": "James Arthur",
+      "storeUrl": "https://music.apple.com/us/album/1165460147",
+      "copyright": "℗ 2016 Sony Music Entertainment Germany GmbH",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "frank-ocean-blonde": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1146195596,
+      "collectionName": "Blonde",
+      "artistName": "Frank Ocean",
+      "storeUrl": "https://music.apple.com/us/album/1146195596",
+      "copyright": "℗ Boys Don't Cry",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-1975-i-like-it-when-you-sleep-for-you-are-so-beautiful-yet-so-unaware-of-it": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8c/7f/98/8c7f9860-fea6-e34b-3b4b-ccf3f9408d60/15UMGIM75912.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440832181,
+      "collectionName": "I like it when you sleep, for you are so beautiful yet so unaware of it",
+      "artistName": "The 1975",
+      "storeUrl": "https://music.apple.com/us/album/1440832181",
+      "copyright": "℗ 2016 Dirty Hit, under exclusive license to Interscope Reco",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "sam-smith-in-the-lonely-hour": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/74/b6/8074b6bc-387f-6cc9-5ede-92b76396ad5f/13UAEIM58958.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440814069,
+      "collectionName": "In the Lonely Hour",
+      "artistName": "Sam Smith",
+      "storeUrl": "https://music.apple.com/us/album/1440814069",
+      "copyright": "℗ 2014 Capitol Records, a division of Universal Music Operat",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-script-no-sound-without-silence": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/3e/f2/d33ef26f-a350-aa1f-ee21-218f095c9014/886444765046.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 903055934,
+      "collectionName": "No Sound Without Silence",
+      "artistName": "The Script",
+      "storeUrl": "https://music.apple.com/us/album/903055934",
+      "copyright": "℗ 2014 Sony Music Entertainment UK Limited",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "ed-sheeran-x-multiply": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b0/75/ec/b075ec42-a102-cde1-132b-9cddbc0d3496/825646285891.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 858518077,
+      "collectionName": "x",
+      "artistName": "Ed Sheeran",
+      "storeUrl": "https://music.apple.com/us/album/858518077",
+      "copyright": "An Asylum Records UK release, a division of Atlantic Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "onerepublic-native": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/93/c1/37/93c137c8-90d8-687a-4f8a-f117ca99c0a1/14UMGIM12027.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440854614,
+      "collectionName": "Native",
+      "artistName": "OneRepublic",
+      "storeUrl": "https://music.apple.com/us/album/1440854614",
+      "copyright": "℗ 2014 Mosley Music/Interscope Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "jhene-aiko-sail-out": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/d4/14/a0d414f8-6cf5-bf24-f722-4a4f32770d22/13UAAIM83456.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440819527,
+      "collectionName": "Sail Out - EP",
+      "artistName": "Jhené Aiko",
+      "storeUrl": "https://music.apple.com/us/album/1440819527",
+      "copyright": "℗ 2013 Def Jam Recordings (ARTium Records)",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-script-3": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2e/ce/f5/2ecef54a-557b-44c8-ef06-2ae4bb176ac1/886443468153.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 550297998,
+      "collectionName": "#3",
+      "artistName": "The Script",
+      "storeUrl": "https://music.apple.com/us/album/550297998",
+      "copyright": "℗ 2012 Sony Music Entertainment UK Limited",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "frank-ocean-channel-orange": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/f8/63/04f863fc-2852-604f-c910-a97ac069506b/12UMGIM40339.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440765580,
+      "collectionName": "channel ORANGE",
+      "artistName": "Frank Ocean",
+      "storeUrl": "https://music.apple.com/us/album/1440765580",
+      "copyright": "℗ 2012 The Island Def Jam Music Group",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "bruno-mars-unorthodox-jukebox": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/a4/7c/e0a47c6f-005a-9f9f-ce29-8e858e2bcfcb/075679957283.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 573962245,
+      "collectionName": "Unorthodox Jukebox",
+      "artistName": "Bruno Mars",
+      "storeUrl": "https://music.apple.com/us/album/573962245",
+      "copyright": "℗ 2012 Atlantic Recording Corporation for the United States",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "adele-21": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1544491232,
+      "collectionName": "21",
+      "artistName": "Adele",
+      "storeUrl": "https://music.apple.com/us/album/1544491232",
+      "copyright": "℗ 2011 XL Recordings Ltd",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "bruno-mars-doo-wops-and-hooligans": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/b1/45/52b1452b-229e-78db-231b-7b43fa0077cc/075679956491.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 576654788,
+      "collectionName": "Doo-Wops & Hooligans",
+      "artistName": "Bruno Mars",
+      "storeUrl": "https://music.apple.com/us/album/576654788",
+      "copyright": "℗ 2010 Elektra Entertainment Group Inc. for the United State",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-script-science-and-faith": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/61/17/e661179c-839a-6d13-a0f3-f97803b281ab/mzi.ccgtsdlp.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 595,
+      "collectionId": 413449587,
+      "collectionName": "Science & Faith (Bonus Track Version)",
+      "artistName": "The Script",
+      "storeUrl": "https://music.apple.com/us/album/413449587",
+      "copyright": "℗ 2010 Sony Music Entertainment UK Limited",
+      "verifiedAt": "2026-12-08T14:13:05Z",
+      "visualMatch": {
+        "note": "Only the Bonus Track Version is on Apple; its cover was compared with the original release group's cover on MusicBrainz/Cover Art Archive and is the same artwork.",
+        "checkedAt": "2026-12-08T14:13:05Z"
+      }
+    },
+    "taylor-swift-fearless": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/6e/a7/cb6ea70a-6cb8-89a0-4da7-91e2d04a7bba/08PNDIM05386.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440924803,
+      "collectionName": "Fearless",
+      "artistName": "Taylor Swift",
+      "storeUrl": "https://music.apple.com/us/album/1440924803",
+      "copyright": "℗ 2008 Taylor Swift",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "the-script-the-script": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/06/81/1706814a-d412-9c54-008f-36475e4785b5/mzm.zwddzkpt.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1055488624,
+      "collectionName": "The Script",
+      "artistName": "The Script",
+      "storeUrl": "https://music.apple.com/us/album/1055488624",
+      "copyright": "℗ All 2008 except Track 8 2009 Sony Music Entertainment UK L",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "alicia-keys-as-i-am": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/88/df/c788dffe-d06f-8923-ad61-a6194daf6616/888880809919.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 294461785,
+      "collectionName": "As I Am (Expanded Edition)",
+      "artistName": "Alicia Keys",
+      "storeUrl": "https://music.apple.com/us/album/294461785",
+      "copyright": "℗ 2007 Sony Music Entertainment",
+      "verifiedAt": "2026-12-08T14:13:05Z",
+      "visualMatch": {
+        "note": "Only the Expanded Edition is on Apple; its cover was compared with the original release group's cover on MusicBrainz/Cover Art Archive and is the same artwork.",
+        "checkedAt": "2026-12-08T14:13:05Z"
+      }
+    },
+    "ne-yo-because-of-you": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/35/2f/ef352f9a-84c5-4719-8ed9-cc6709fe45ce/07UMGIM05040.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 595,
+      "collectionId": 1440757452,
+      "collectionName": "Because of You",
+      "artistName": "Ne-Yo",
+      "storeUrl": "https://music.apple.com/us/album/1440757452",
+      "copyright": "℗ 2007 The Island Def Jam Music Group",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "onerepublic-dreaming-out-loud": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/5b/2c/bc5b2c34-a392-3cd2-4077-12d6b8451ba3/07UMGIM16721.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 595,
+      "collectionId": 1440889649,
+      "collectionName": "Dreaming Out Loud",
+      "artistName": "OneRepublic",
+      "storeUrl": "https://music.apple.com/us/album/1440889649",
+      "copyright": "℗ 2016 Mosley Music/Interscope Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "john-mayer-continuum": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/a0/f4/7aa0f487-f983-390e-73ef-005115eea1e0/dj.oqpplyfm.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 184335550,
+      "collectionName": "Continuum",
+      "artistName": "John Mayer",
+      "storeUrl": "https://music.apple.com/us/album/184335550",
+      "copyright": "℗ 2006 Aware Records LLC",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "ne-yo-in-my-own-words": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/37/c5/f137c5cc-c6c0-cdf3-909f-6800c3e4e31c/06UMGIM17731.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 595,
+      "collectionId": 1440783129,
+      "collectionName": "In My Own Words",
+      "artistName": "Ne-Yo",
+      "storeUrl": "https://music.apple.com/us/album/1440783129",
+      "copyright": "℗ 2006 The Island Def Jam Music Group",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "lifehouse-lifehouse": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/e3/4c/eee34c4e-93ec-af8e-5d58-b435a519a6aa/00602557705249.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1443833959,
+      "collectionName": "Lifehouse",
+      "artistName": "Lifehouse",
+      "storeUrl": "https://music.apple.com/us/album/1443833959",
+      "copyright": "℗ 2005 Geffen Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "mariah-carey-the-emancipation-of-mimi": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/66/31/346631f0-dc0e-500f-7cb8-537e7523e022/15UMGIM78299.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1476731879,
+      "collectionName": "The Emancipation Of Mimi",
+      "artistName": "Mariah Carey",
+      "storeUrl": "https://music.apple.com/us/album/1476731879",
+      "copyright": "An Island Records and Mariah Carey Release; ℗ 2005 UMG Recor",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "coldplay-x-and-y": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/82/48/0c8248a8-4a5b-d30d-8056-f32d650d2fc9/190295978068.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1123076757,
+      "collectionName": "X&Y",
+      "artistName": "Coldplay",
+      "storeUrl": "https://music.apple.com/us/album/1123076757",
+      "copyright": "℗ 2007 Parlophone Records Ltd, a Warner Music Group Company",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "alicia-keys-the-diary-of-alicia-keys": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/07/c6/c207c6ee-e3f1-cad2-1259-69a3ebd08b5c/828765571227.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 255342344,
+      "collectionName": "The Diary of Alicia Keys",
+      "artistName": "Alicia Keys",
+      "storeUrl": "https://music.apple.com/us/album/255342344",
+      "copyright": "℗ 2003 RCA/JIVE Label Group, a unit of Sony Music Entertainm",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "coldplay-a-rush-of-blood-to-the-head": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1122775993,
+      "collectionName": "A Rush of Blood to the Head",
+      "artistName": "Coldplay",
+      "storeUrl": "https://music.apple.com/us/album/1122775993",
+      "copyright": "℗ 2002 Parlophone Records Ltd, a Warner Music Group Company",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "maroon-5-songs-about-jane": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/3e/25/d03e255d-e205-0e66-20f6-01e251896c25/14UMGIM27076.rgb.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1440851650,
+      "collectionName": "Songs About Jane",
+      "artistName": "Maroon 5",
+      "storeUrl": "https://music.apple.com/us/album/1440851650",
+      "copyright": "℗ 2014 Interscope Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "usher-8701": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/1f/06/e71f062b-71c8-3b06-49d3-a0842a759684/078221471527.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 268532446,
+      "collectionName": "8701",
+      "artistName": "USHER",
+      "storeUrl": "https://music.apple.com/us/album/268532446",
+      "copyright": "℗ 2001 Arista Records",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "train-drops-of-jupiter": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/22/ae/1c22ae8d-a7e7-cfc5-c2c8-ef5b38c9fa03/5099706988823.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 311629490,
+      "collectionName": "Drops of Jupiter",
+      "artistName": "Train",
+      "storeUrl": "https://music.apple.com/us/album/311629490",
+      "copyright": "℗ 2000, 2001 Columbia Records, a division of Sony Music Ente",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "alicia-keys-songs-in-a-minor": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/4d/55/bb4d552c-04d8-29ba-1b41-6ff8bcd199a5/808132000222.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 256936779,
+      "collectionName": "Songs In A Minor",
+      "artistName": "Alicia Keys",
+      "storeUrl": "https://music.apple.com/us/album/256936779",
+      "copyright": "℗ 2001 Sony Music Entertainment",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "matchbox-twenty-mad-season": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c6/c2/16/c6c21671-acbd-f954-9f69-416b8c39f50b/075679957542.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 580023802,
+      "collectionName": "Mad Season",
+      "artistName": "Matchbox Twenty",
+      "storeUrl": "https://music.apple.com/us/album/580023802",
+      "copyright": "℗ 2000 Atlantic Recording Corporation for the United States",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "coldplay-parachutes": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1122782080,
+      "collectionName": "Parachutes",
+      "artistName": "Coldplay",
+      "storeUrl": "https://music.apple.com/us/album/1122782080",
+      "copyright": "℗ 2000 Parlophone Records Ltd, a Warner Music Group Company",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "brian-mcknight-back-at-one": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/d3/e5/dad3e5f1-91ec-13bd-c905-e0862880aaee/06UMGIM32674.rgb.jpg/600x600bb.jpg",
+      "width": 593,
+      "height": 600,
+      "collectionId": 1440635644,
+      "collectionName": "Back At One",
+      "artistName": "Brian McKnight",
+      "storeUrl": "https://music.apple.com/us/album/1440635644",
+      "copyright": "℗ 1999 Motown Records, a Division of UMG Recordings, Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "backstreet-boys-millennium": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/6b/e9/5f6be919-1b9e-30ef-45b7-cc27fc428fd5/012414167224.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 283567119,
+      "collectionName": "Millennium",
+      "artistName": "Backstreet Boys",
+      "storeUrl": "https://music.apple.com/us/album/283567119",
+      "copyright": "℗ 1999 Zomba Recording LLC",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "goo-goo-dolls-dizzy-up-the-girl": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2c/13/18/2c131801-00af-58b1-3cc2-13abf4ad5416/093624919162.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1109658139,
+      "collectionName": "Dizzy Up the Girl",
+      "artistName": "The Goo Goo Dolls",
+      "storeUrl": "https://music.apple.com/us/album/1109658139",
+      "copyright": "℗ 1998 Warner Records Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z",
+      "visualMatch": {
+        "note": "Apple credits the band as \"The Goo Goo Dolls\"; same 1998 album.",
+        "checkedAt": "2026-12-08T14:13:05Z"
+      }
+    },
+    "mariah-carey-butterfly": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b8/fb/9b/b8fb9b86-32ab-5f6a-0e50-35b0e991ee44/mzi.stdlgspm.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 192812283,
+      "collectionName": "Butterfly",
+      "artistName": "Mariah Carey",
+      "storeUrl": "https://music.apple.com/us/album/192812283",
+      "copyright": "℗ 1997 Columbia Records, a division of Sony Music Entertainm",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "toni-braxton-secrets": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/61/1f/fd611f8f-1edc-8c6a-ce32-2882441f5f82/886443468986.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 526521410,
+      "collectionName": "Secrets",
+      "artistName": "Toni Braxton",
+      "storeUrl": "https://music.apple.com/us/album/526521410",
+      "copyright": "℗ 1996 LaFace Records LLC",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "mariah-carey-daydream": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/c7/07/01c70785-7c45-a82b-7d9a-49f521e4d373/074646670026.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 169962059,
+      "collectionName": "Daydream",
+      "artistName": "Mariah Carey",
+      "storeUrl": "https://music.apple.com/us/album/169962059",
+      "copyright": "℗ 1995 Columbia Records, a division of Sony Music Entertainm",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "boyz-ii-men-ii": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e4/82/d0/e482d0d0-7d1e-9615-ffba-60f973f25527/06UMGIM04523.rgb.jpg/600x600bb.jpg",
+      "width": 586,
+      "height": 600,
+      "collectionId": 1440925670,
+      "collectionName": "II",
+      "artistName": "Boyz II Men",
+      "storeUrl": "https://music.apple.com/us/album/1440925670",
+      "copyright": "℗ 1994 UMG Recordings, Inc.",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "mariah-carey-music-box": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1a/c7/08/1ac708ec-f080-71f5-0580-ff81bc48b0e6/196871356909.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 1706160663,
+      "collectionName": "Music Box",
+      "artistName": "Mariah Carey",
+      "storeUrl": "https://music.apple.com/us/album/1706160663",
+      "copyright": "℗ 1993 Columbia Records, a division of Sony Music Entertainm",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "boyz-ii-men-boomerang-original-soundtrack": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/04/a9/73/04a973d9-0479-f68e-2a1d-cfcfc12c41b5/dj.qkymbdbw.jpg/600x600bb.jpg",
+      "width": 596,
+      "height": 600,
+      "collectionId": 258605994,
+      "collectionName": "Boomerang (Original Soundtrack)",
+      "artistName": "Various Artists",
+      "storeUrl": "https://music.apple.com/us/album/258605994",
+      "copyright": "℗ 1992 LaFace Records LLC",
+      "verifiedAt": "2026-12-08T14:13:05Z",
+      "visualMatch": {
+        "note": "The 1992 soundtrack, credited on Apple to Various Artists (Boyz II Men's \"End of the Road\" is on it).",
+        "checkedAt": "2026-12-08T14:13:05Z"
+      }
+    },
+    "mariah-carey-emotions": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/b9/66/82/b96682c2-4c2a-d01c-b849-68cb44511209/dj.soxgewfo.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 193524777,
+      "collectionName": "Emotions",
+      "artistName": "Mariah Carey",
+      "storeUrl": "https://music.apple.com/us/album/193524777",
+      "copyright": "℗ 1991 Columbia Records, a division of Sony Music Entertainm",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    },
+    "mariah-carey-mariah-carey": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/5c/bc/585cbcc5-efca-dd51-c8dc-69e44f01b27f/mzi.xgrszxsu.jpg/600x600bb.jpg",
+      "width": 600,
+      "height": 600,
+      "collectionId": 169605890,
+      "collectionName": "Mariah Carey",
+      "artistName": "Mariah Carey",
+      "storeUrl": "https://music.apple.com/us/album/169605890",
+      "copyright": "℗ 1990 Columbia Records,  a division of Sony Music Entertain",
+      "verifiedAt": "2026-12-08T14:13:05Z"
+    }
+  },
+  "unresolved": [
+    {
+      "id": "juan-karlos-juan-karlos",
+      "reason": "No Apple Music release titled \"juan karlos\" (Apple has \"Jkl\", 2017, and \"Diwa\", 2020); not substituted."
+    },
+    {
+      "id": "ben-and-ben-ben-and-ben",
+      "reason": "The 2017 self-titled album is not in Apple's US catalog; only later albums and singles are. Not substituted."
+    },
+    {
+      "id": "calum-scott-only-human",
+      "reason": "Apple only has the Special Edition and Deluxe; both covers differ visibly from the original's."
+    },
+    {
+      "id": "mariah-carey-e-mc2",
+      "reason": "Apple only has the Deluxe Version, and no original cover was found to compare it with."
+    },
+    {
+      "id": "usher-confessions",
+      "reason": "Apple only has the Expanded and 20th Anniversary editions; both covers differ from the original's."
+    },
+    {
+      "id": "westlife-coast-to-coast",
+      "reason": "Apple only has the Expanded Edition, and no original cover was found to compare it with."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Your music lives in storage (npm run music:upload), never in the deployment.
+music/

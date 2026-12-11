@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "moonlight": 10,
+    "shooting-stars": 10,
+    "cloud-nine": 10,
+    "midnight-city": 10,
+    "rainy-nights": 10,
+    "sunset-dreams": 10,
+    "nostalgia": 10
+  },
+  "sizes": [
+    640,
+    200
+  ]
+}

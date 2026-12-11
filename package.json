@@ -1,0 +1,68 @@
+{
+  "name": "aura",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "validate": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "generate:brand": "node scripts/generate-brand.mjs && python3 scripts/generate-icons.py",
+    "images:artists": "node scripts/run.mjs scripts/fetch-artist-images.ts",
+    "images:albums": "node scripts/run.mjs scripts/fetch-album-artwork.ts",
+    "images:docs": "node scripts/run.mjs scripts/write-image-sources.ts",
+    "images:audit": "node scripts/run.mjs scripts/audit-images.ts",
+    "artwork:discover": "node scripts/run.mjs scripts/artwork-discover.ts",
+    "artwork:approve": "node scripts/run.mjs scripts/artwork-approve.ts",
+    "images:audit:artists": "node scripts/run.mjs scripts/audit-images.ts --only=artists",
+    "images:audit:albums": "node scripts/run.mjs scripts/audit-images.ts --only=albums",
+    "prebuild": "node scripts/run.mjs scripts/fetch-artist-images.ts --if-env && node scripts/run.mjs scripts/fetch-album-artwork.ts --if-env",
+    "playback:resolve": "node scripts/run.mjs scripts/resolve-playback.ts",
+    "playback:audit": "node scripts/run.mjs scripts/audit-playback.ts",
+    "audius:match": "node scripts/run.mjs scripts/match-audius.ts",
+    "music:import": "node scripts/run.mjs scripts/import-music.ts",
+    "music:upload": "node scripts/run.mjs scripts/upload-music.ts"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@vercel/blob": "^2.9.0",
+    "framer-motion": "^15.0.1",
+    "geist": "^1.9.2",
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.0",
+    "jiti": "^2.7.0",
+    "music-metadata": "^13.2.2",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "overrides": {
+    "@vercel/cli-config": {
+      "zod": "4.6.7"
+    }
+  }
+}

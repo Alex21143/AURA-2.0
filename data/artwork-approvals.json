@@ -1,0 +1,4 @@
+{
+  "note": "Reviewed artwork records (see docs/ARTWORK.md). Only records with status \"approved\" are shown in the app; \"pending-review\" and \"rejected\" records keep the AURA fallback. Written by `npm run artwork:approve`; never edited by discovery.",
+  "records": {}
+}

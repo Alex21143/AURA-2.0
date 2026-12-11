@@ -1,0 +1,28 @@
+{
+  "note": "Edit this file (not code) to steer `npm run music:import`. `artistAliases`: any spelling found in folder or file names (lower-case) mapped to the artist's display name. `overrides`: by file path inside music/ (forward slashes), set any of title, artists (first = primary), album, year, trackNumber, genres, cover (an image path inside music/), exclude (true to leave a file out). `defaultTrack`: the file AURA selects on first launch.",
+  "defaultTrack": "Gdee/GDEE - Alice.mp3",
+  "artistAliases": {
+    "gdee": "GDee",
+    "lany": "LANY",
+    "ne-yo": "Ne-Yo",
+    "neyo": "Ne-Yo",
+    "jame arthur": "James Arthur",
+    "james arthur": "James Arthur",
+    "goo goo dolls": "Goo Goo Dolls",
+    "the goo goo dolls": "Goo Goo Dolls",
+    "giveon": "Giveon",
+    "skusta clee": "Skusta Clee",
+    "bullet d": "Bullet D",
+    "flow g": "Flow G",
+    "prince royce": "Prince Royce",
+    "the 1975": "The 1975",
+    "sza": "SZA",
+    "mindwave": "Mindwave",
+    "naughty boy": "Naughty Boy",
+    "wiz khalifa": "Wiz Khalifa",
+    "travis scott": "Travis Scott",
+    "normani": "Normani",
+    "boyz ii men": "Boyz II Men"
+  },
+  "overrides": {}
+}
